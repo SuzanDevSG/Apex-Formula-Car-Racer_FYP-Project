@@ -1,0 +1,6 @@
+@Apex_Formula.API_HostAddress = http://localhost:5173
+
+GET {{Apex_Formula.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
